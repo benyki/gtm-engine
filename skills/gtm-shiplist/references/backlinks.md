@@ -41,3 +41,23 @@ matters.
 - **Many profile links are nofollow.** They still get the product found and indexed;
   don't spend more than a few minutes on any one site.
 - Log each live page URL under **Log** in `shiplist.md`.
+
+## Get cited by AI tools
+
+Assistants answer from search indexes, so a new site has to be in the ones they read.
+Do these in order, right after the site is live. Source:
+[@arthuryuzbashev](https://x.com/arthuryuzbashev/status/2130051524709716296), Dec 2026;
+the notes are what we checked ourselves.
+
+| # | Do | Where | Notes |
+|---|---|---|---|
+| 1 | Submit the site to Brave Search | <https://search.brave.com/submit-url> | Claude's web search is reported to run on Brave's index. It is a crawl request, not a guarantee, and Brave has no webmaster console to check it in |
+| 2 | Add the site to Bing Webmaster Tools, submit the sitemap, turn on IndexNow | <https://www.bing.com/webmasters>, <https://www.bing.com/indexnow/getstarted> | Bing's index feeds ChatGPT search, Copilot and Yahoo. IndexNow: a key file at the site root, then POST each new or changed URL. Bing, Yandex, Naver, Seznam and Yep take it; Google does not |
+| 3 | Reddit | the subreddit row in `shiplist.md` | Every assistant reads Reddit. The launch post counts; so do honest answers in threads where people ask for a product like this. Rules in `launch-announcement/references/reddit.md` |
+| 4 | Check the product in Yahoo Scout | <https://scout.yahoo.com> | Yahoo's answer engine. It has no submit form: it reads Bing's index, so step 2 is the work. Ask it the question the product answers and see what it cites |
+| 5 | AEO articles | the product's own blog or docs | AEO is answer engine optimization. One page per question a buyer would ask an assistant ("best X for Y", "X vs Z", "how to do Y"), the answer in the first two sentences, then the detail. Skill: `gtm-seo`. After launch day, not on it |
+| 6 | Backlinks | the table above | |
+
+Steps 1 and 2 take about 15 minutes and are the agent's to prepare: the founder signs in
+and verifies the domain. Log what was submitted, with the date, under **Log** in
+`shiplist.md`.
