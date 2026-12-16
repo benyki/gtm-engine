@@ -70,6 +70,7 @@ So the Log can say where people came from. Skipped? Move these rows to Cut with 
 
 ### Dated spots (these run on schedules)
 
+- [ ] `agent` **(today)** Product Hunt flagship: count the people who'll try it at 00:01 PT against the first-hour numbers in `references/product-hunt.md` (in `gtm-shiplist`). Too few? Say so, and suggest a later date or Show HN
 - [ ] `founder` **(today)** Product Hunt: schedule the launch for 00:01 PT on launch day. Launching today and it's past 00:01 PT: launch now with fewer hours, or schedule tomorrow 00:01 PT as a second wave. <https://www.producthunt.com> (Launch, from your profile menu)
 - [ ] `founder` Uneed: free queue or paid date, whichever lands on launch day. <https://www.uneed.best>
 - [ ] `founder` Peerlist Launchpad: the week that contains launch day. <https://peerlist.io/launchpad>
