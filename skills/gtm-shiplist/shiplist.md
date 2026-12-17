@@ -70,6 +70,7 @@ So the Log can say where people came from. Skipped? Move these rows to Cut with 
 
 ### Dated spots (these run on schedules)
 
+- [ ] `agent` **(today)** Product Hunt flagship: count the people who'll try it at 00:01 PT against the first-hour numbers in `references/product-hunt.md` (in `gtm-shiplist`). Too few? Say so, and suggest a later date or Show HN
 - [ ] `founder` **(today)** Product Hunt: schedule the launch for 00:01 PT on launch day. Launching today and it's past 00:01 PT: launch now with fewer hours, or schedule tomorrow 00:01 PT as a second wave. <https://www.producthunt.com> (Launch, from your profile menu)
 - [ ] `founder` Uneed: free queue or paid date, whichever lands on launch day. <https://www.uneed.best>
 - [ ] `founder` Peerlist Launchpad: the week that contains launch day. <https://peerlist.io/launchpad>
@@ -108,7 +109,7 @@ Launching today: start at the current hour and go down the rows in order; the ti
 | 06:00 | 9:16 demo clip | TikTok, Reels, Shorts (`upload-post` or by hand) | founder |
 | 07:00 | Promo channel only, in groups the founder really belongs to | Discord, Slack, WhatsApp groups | founder |
 | every hour | Answer every comment, first on the flagship, then Reddit | all | founder, agent drafts replies |
-| evening, optional | Directory batch: backlinks and search, not traffic. Ranked list in `launch-announcement/references/directories.md` (LaunchIgniter, Micro Launch, Foundrlist, SaaSHub, BetaList, DevHunt, Fazier, TAAFT for AI) | directories | founder |
+| evening, optional | Directory batch: backlinks and search, not traffic. Ranked list in `launch-announcement/references/directories.md` (LaunchIgniter, Micro Launch, Foundrlist, SaaSHub, BetaList, DevHunt, Fazier, TAAFT for AI). Easy profile backlinks (Medium, Crunchbase, DEV, linktr.ee...) and getting cited by AI tools (submit to Brave, Bing Webmaster Tools with IndexNow): `references/backlinks.md` in `gtm-shiplist` | directories, profiles, search indexes | founder |
 | 23:00 | Fill the Log. Post the result: rank, what people said, thanks | X, LinkedIn, Bluesky | founder |
 
 **Show HN as flagship instead:** post a weekday between 08:00 and 10:00 Eastern, stay on it for the first 30 minutes, and move Product Hunt to another day. Never both on one day.
