@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# gtm-engine install: the six skills, nothing else.
+# gtm-engine install: the seven skills, nothing else.
 #
 #   curl -fsSL https://raw.githubusercontent.com/benyki/gtm-engine/main/install.sh | bash
 #
@@ -84,6 +84,6 @@ fi
 step "Done."
 cat <<'EOF'
 In any project, tell your agent:  run gtm
-It picks a template (outreach, seo, social, video) or none, makes
+It picks a template (outreach, seo, social, video, aso) or none, makes
 workflows/<name>/ in that project, and ships a first piece.
 EOF

@@ -1,0 +1,4 @@
+# Captures and renders: heavy, and made again from plan.csv
+screenshots/raw/
+screenshots/out/
+.DS_Store

@@ -99,6 +99,19 @@ How it's used: [gtm-social/references/images.md](../skills/gtm-social/references
 Video posting options (manual / Upload Post / Buffer):
 [gtm-video/references/posting-options.md](../skills/gtm-video/references/posting-options.md).
 
+### gtm-aso
+
+Nothing required: the checker needs Python 3, the screenshot compositor adds
+Pillow. Everything else is optional and only for apps that already use it.
+
+| What | Where | Getting the key | Cost |
+|---|---|---|---|
+| **Pillow** | `pip install Pillow` | n/a | free |
+| **App Store Connect API key** *(optional, read-only is enough)* | <https://appstoreconnect.apple.com/access/integrations/api> | Users and Access → Integrations → generate a key, download the `.p8` once | free |
+| **EAS metadata** *(Expo apps)* | <https://docs.expo.dev/eas/metadata/> | n/a | free |
+| **fastlane deliver** *(other apps)* | <https://docs.fastlane.tools/actions/deliver/> | n/a | free |
+| **Apple Search Ads** *(keyword popularity)* | <https://searchads.apple.com> | an account; popularity shows while building a campaign | free to look |
+
 ### Posting for video (optional — manual needs nothing)
 
 | What | Where | Getting the key | Cost |

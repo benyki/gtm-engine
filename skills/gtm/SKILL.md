@@ -1,6 +1,6 @@
 ---
 name: gtm
-description: Start a marketing workflow in any project and ship a first piece today. A workflow is one folder in the project's workflows/; gtm-outreach, gtm-seo, gtm-social and gtm-video are optional templates to start it from, or it can be built freely. Use when the user says "run gtm", "set up gtm", "start a growth workflow", "marketing workflow", "help me get users", or points you at the gtm-engine repo.
+description: Start a marketing workflow in any project and ship a first piece today. A workflow is one folder in the project's workflows/; gtm-outreach, gtm-seo, gtm-social, gtm-video and gtm-aso are optional templates to start it from, or it can be built freely. Use when the user says "run gtm", "set up gtm", "start a growth workflow", "marketing workflow", "help me get users", or points you at the gtm-engine repo.
 ---
 
 # gtm
@@ -42,6 +42,7 @@ Defaults, which a workflow may break when it has a reason:
    | `gtm-seo` | articles that answer the questions real people ask |
    | `gtm-social` | LinkedIn, X and Bluesky posts in the user's voice |
    | `gtm-video` | short vertical videos: script, voice, footage, render |
+   | `gtm-aso` | App Store and Google Play listing changes, checked, then measured |
 
    If the user has no preference, suggest outreach: drafts today and replies
    this week, with no keys when they already have a list. Anything none of
